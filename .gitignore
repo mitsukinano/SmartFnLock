@@ -1,0 +1,14 @@
+# Compiled binaries & debug files
+*.exe
+*.dll
+*.obj
+*.o
+*.pdb
+*.ilk
+
+# Local runtime config
+SmartFnLock.ini
+
+# Zig build cache / output
+.zig-cache/
+zig-out/
