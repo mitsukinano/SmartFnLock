@@ -3,6 +3,7 @@
 *.dll
 *.obj
 *.o
+*.res
 *.pdb
 *.ilk
 
